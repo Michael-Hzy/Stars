@@ -1,10 +1,7 @@
-# Stars
-
-# Hi there!!!
-# Happy new year!!!
+# Hi!!!
 
 This is a kernel build from scratch ------ Stars
 hope this fits you well!
 
 Michael
-2027/1/1
+2027/1/1(Happy new year!)
